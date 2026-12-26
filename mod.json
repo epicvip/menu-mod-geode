@@ -1,0 +1,27 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "version": "v2.0.0",
+    "id": "player.menubg",
+    "name": "My Menu",
+    "developer": "player",
+    "description": "Custom main menu: background, animation and music",
+    "settings": {
+        "background": {
+            "type": "file",
+            "name": "Background image",
+            "default": "",
+            "control": { "dialog": "open", "filters": [ { "description": "Images", "files": ["*.png", "*.jpg", "*.jpeg"] } ] }
+        },
+        "frames": { "type": "folder", "name": "Animation frames folder", "default": "" },
+        "fps": { "type": "int", "name": "Animation FPS", "default": 12, "min": 1, "max": 30 },
+        "dim": { "type": "int", "name": "Darken background", "default": 0, "min": 0, "max": 200 },
+        "hide-logo": { "type": "bool", "name": "Hide game logo", "default": false },
+        "music": {
+            "type": "file",
+            "name": "Menu music",
+            "default": "",
+            "control": { "dialog": "open", "filters": [ { "description": "Music", "files": ["*.mp3", "*.ogg", "*.wav"] } ] }
+        }
+    }
+}
